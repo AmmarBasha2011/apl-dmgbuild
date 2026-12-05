@@ -1,0 +1,20 @@
+{
+  "name": "dmgbuild",
+  "package": "dmgbuild",
+  "version": "1.0.0",
+  "title": "مكتبة dmgbuild — مكتبة dmgbuild للغة APL للغة APL",
+  "description": "مكتبة dmgbuild للغة APL. كلمات عربية للغة APL تلف حزمة dmgbuild.",
+  "entry": "dmgbuild_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dmgbuild"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dmgbuild"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dmgbuild"
+}
