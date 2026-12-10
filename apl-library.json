@@ -3,7 +3,7 @@
  "package": "dmgbuild",
  "version": "1.0.0",
  "title": "مكتبة dmgbuild للغة APL",
- "description": "مكتبة dmgbuild للغة APL. كلمات عربية للغة APL تلف حزمة dmgbuild.",
+ "description": "بناء صور أقراص macOS بأسماء عربية: قراءة إعداد JSON وتوليد الصورة.",
  "entry": "dmgbuild_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
